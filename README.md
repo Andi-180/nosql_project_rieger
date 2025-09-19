@@ -1,70 +1,61 @@
-# Getting Started with Create React App
+# NoSQL - Week 7 - Project 1
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a solution for the "Project 1" assignment in the Week 7 NoSQL course. It consists of a React frontend and a Node.js/Express backend that fetches and displays a list of burgers from a document database hosted on Astra DataStax.
 
-## Available Scripts
+## Tech Stack
 
-In the project directory, you can run:
+*   **Frontend:** React
+*   **Backend:** Node.js, Express
+*   **Database:** Astra DataStax (NoSQL Document DB)
+*   **API Client:** Axios
 
-### `npm start`
+## Getting Started
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+To get a local copy up and running, follow these simple steps.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Prerequisites
 
-### `npm test`
+*   Node.js and npm must be installed on your machine.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Installation
 
-### `npm run build`
+1.  Clone the repository.
+2.  Install the NPM packages from the root directory:
+    ```sh
+    npm install
+    ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Environment Variables
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+This project requires environment variables to connect to the Astra DataStax database. Create a file named `.env` in the root directory of the project and add the following variables:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
+DATA_URL="YOUR_ASTRA_DB_DATA_URL"
+ASTRA_TOKEN="YOUR_ASTRA_DB_APPLICATION_TOKEN"
+```
 
-### `npm run eject`
+**Note:** For security reasons, my personal `.env` file containing these credentials is not committed to this public repository.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Running the Application
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+You need to run the backend and frontend servers simultaneously in two separate terminal windows.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1.  **Start the Backend Server:**
+    ```sh
+    npm run start:be
+    ```
+    The backend will be running on `http://localhost:8000`.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2.  **Start the Frontend Server:**
+    ```sh
+    npm run start:fe
+    ```
+    The frontend will open automatically in your browser at `http://localhost:3000`.
 
-## Learn More
+## Project Status
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The application is fully functional on my local machine. The frontend successfully fetches the burger data from the backend and displays it.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+I am attaching a screenshot below to demonstrate the working application (of course only on localhost).
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+![working_application](public/project.png)
